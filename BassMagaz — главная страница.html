@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BassMagaz — магазин другого автозвука во Владимире</title>
+<meta name="claude:search" content="Главная страница интернет-магазина автозвука BassMagaz во Владимире: каталог акустики, сабвуферов, магнитол и усилителей, подбор комплекта по авто и бюджету, акции, установка, отзывы и контакты. Тёмный дизайн с анимированным эквалайзером и переключателем светлой темы. Похоже на сайты магазинов car audio и тюнинга.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a0b;--s:#141518;--s2:#1c1d21;--tx:#f2f3f5;--mu:#9a9ca4;--bd:rgba(255,255,255,.1);--acc:#c6ff00;--at:#c6ff00;--on:#0a0a0b;--hd:rgba(10,10,11,.82);color-scheme:dark}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f6f6f3;--s:#fff;--s2:#ecece7;--tx:#121214;--mu:#62646b;--bd:rgba(0,0,0,.12);--at:#4a6600;--hd:rgba(246,246,243,.85);color-scheme:light}}
+:root[data-theme="light"]{--bg:#f6f6f3;--s:#fff;--s2:#ecece7;--tx:#121214;--mu:#62646b;--bd:rgba(0,0,0,.12);--at:#4a6600;--hd:rgba(246,246,243,.85);color-scheme:light}
+*{box-sizing:border-box;margin:0}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font:400 16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--hd);backdrop-filter:blur(14px);z-index:10}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:Unbounded,Inter,sans-serif;line-height:1.12;font-weight:700;letter-spacing:-.01em}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.w{max-width:1160px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+h2{font-size:clamp(26px,4vw,40px);margin-bottom:28px;max-width:20ch}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:var(--hd);backdrop-filter:blur(14px);border-bottom:1px solid var(--bd)}
+.hb{display:flex;align-items:center;gap:20px;height:64px}
+.logo{font:700 19px Unbounded,sans-serif}.logo i{font-style:normal;color:var(--at)}
+nav{display:flex;gap:22px;margin-left:12px;color:var(--mu);font-size:15px}nav a:hover{color:var(--tx)}
+.sp{flex:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 22px;border-radius:999px;border:1px solid var(--bd);background:transparent;color:var(--tx);font:600 15px Inter,sans-serif;cursor:pointer;transition:transform .15s,box-shadow .2s}
+.btn.p{background:var(--acc);color:var(--on);border-color:var(--acc)}
+.btn.p:hover{box-shadow:0 0 28px rgba(198,255,0,.4);transform:translateY(-1px)}
+.ic{width:44px;padding:0}
+.tel{font-weight:600}
+.hero{padding:56px 0 40px;position:relative;overflow:hidden}
+.hero h1{font-size:clamp(34px,7vw,76px);max-width:14ch}
+.hero p{color:var(--mu);font-size:18px;max-width:46ch;margin:22px 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.eq{display:flex;align-items:flex-end;gap:5px;height:clamp(120px,22vw,220px);margin-top:48px;border-bottom:1px solid var(--bd)}
+.eq b{flex:1;background:linear-gradient(to top,var(--acc),transparent);border-radius:6px 6px 0 0;height:100%;transform-origin:bottom;animation:eq 1.4s ease-in-out infinite alternate;opacity:.9}
+@keyframes eq{from{transform:scaleY(.12)}to{transform:scaleY(var(--h,1))}}
+.tr{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:28px}
+.tr div{background:var(--s);border:1px solid var(--bd);border-radius:16px;padding:16px 18px;font-size:14px;color:var(--mu)}
+.tr strong{display:block;color:var(--tx);font-size:16px}
+.bento{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.cat{background:var(--s);border:1px solid var(--bd);border-radius:20px;padding:22px;min-height:150px;display:flex;flex-direction:column;justify-content:space-between;transition:border-color .2s,transform .2s}
+.cat:hover{border-color:var(--acc);transform:translateY(-3px)}
+.cat.big{grid-column:span 2;background:linear-gradient(135deg,var(--s),var(--s2))}
+.cat span{font-size:28px}.cat h3{font-size:16px}.cat small{color:var(--mu);font-size:13px;display:block;margin-top:4px}
+.quiz{background:var(--s);border:1px solid var(--bd);border-radius:28px;padding:clamp(24px,5vw,48px);display:grid;grid-template-columns:1fr 1.2fr;gap:36px}
+.quiz p{color:var(--mu)}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.opt{min-height:52px;border-radius:14px;border:1px solid var(--bd);background:var(--s2);color:var(--tx);font:500 15px Inter;cursor:pointer;padding:10px 14px;text-align:left}
+.opt:hover{border-color:var(--acc)}
+.bar{height:4px;background:var(--s2);border-radius:4px;overflow:hidden;margin-bottom:18px}.bar i{display:block;height:100%;background:var(--acc);width:0;transition:width .3s}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--s);border:1px solid var(--bd);border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.ph{aspect-ratio:4/3;border-radius:14px;background:radial-gradient(circle at 50% 60%,rgba(198,255,0,.22),transparent 60%),var(--s2);display:grid;place-items:center;font-size:54px}
+.tag{align-self:flex-start;font-size:12px;font-weight:600;background:var(--acc);color:var(--on);border-radius:999px;padding:2px 10px}
+.pr{font:700 22px Unbounded,sans-serif}
+.promo{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.promo a{border:1px solid var(--bd);border-radius:20px;padding:26px;background:var(--s)}
+.promo a:hover{border-color:var(--acc)}.promo p{color:var(--mu);margin-top:6px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;counter-reset:s}
+.steps div{border-left:2px solid var(--acc);padding:4px 0 4px 16px}.steps b{display:block}.steps span{color:var(--mu);font-size:14px}
+.gar{background:var(--acc);color:var(--on);border-radius:28px;padding:clamp(26px,5vw,52px);display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:center}
+.gar h2{margin:0 0 10px}
+.gar form{display:grid;gap:10px}
+input{min-height:48px;border-radius:12px;border:1px solid rgba(0,0,0,.25);background:rgba(255,255,255,.65);padding:0 14px;font:16px Inter;color:#0a0a0b}
+.gar .btn{background:#0a0a0b;color:#fff;border-color:#0a0a0b}
+.mq{overflow:hidden;border-block:1px solid var(--bd);padding:22px 0}
+.mq div{display:flex;gap:56px;width:max-content;animation:mq 28s linear infinite;font:700 22px Unbounded;color:var(--mu)}
+@keyframes mq{to{transform:translateX(-50%)}}
+.rv q{quotes:none;display:block}
+.rv small{color:var(--mu)}
+.ct{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.ct ul{list-style:none;padding:0;display:grid;gap:12px}
+.map{border-radius:24px;border:1px solid var(--bd);background:repeating-linear-gradient(45deg,var(--s),var(--s) 14px,var(--s2) 14px,var(--s2) 28px);min-height:260px;display:grid;place-items:center;text-align:center;padding:20px}
+footer{border-top:1px solid var(--bd);padding:36px 0 96px;color:var(--mu);font-size:14px}
+.fl{display:flex;gap:20px;flex-wrap:wrap;margin-bottom:14px}
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:12;box-shadow:0 8px 30px rgba(0,0,0,.35)}
+@media(max-width:860px){nav,.tel{display:none}.bento{grid-template-columns:1fr 1fr}.quiz,.gar,.ct,.promo{grid-template-columns:1fr}.grid3{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}section{padding:52px 0}}
+@media(prefers-reduced-motion:reduce){.eq b,.mq div{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="w hb">
+<a class="logo" href="#top">Bass<i>Magaz</i></a>
+<nav><a href="#cat">Каталог</a><a href="#sale">Акции</a><a href="#service">Услуги</a><a href="#help">Как купить</a><a href="#contacts">Контакты</a></nav>
+<span class="sp"></span>
+<a class="tel" href="tel:+79308300714">+7 (930) 830-07-14</a>
+<button class="btn ic" id="th" aria-label="Сменить тему">◐</button>
+<button class="btn p" id="cart" aria-label="Корзина">Корзина · <span id="cn">0</span></button>
+</div></header>
+
+<main id="top">
+<div class="w hero">
+<h1>Звук, который чувствуешь всем телом</h1>
+<p>Автоакустика, сабвуферы, магнитолы и усилители во Владимире. Работаем с 2010 года, ставим и настраиваем в магазине, отправляем по всей России.</p>
+<div class="cta"><a class="btn p" href="#cat">Открыть каталог</a><a class="btn" href="#quiz">Подобрать звук</a></div>
+<div class="eq" id="eq" aria-hidden="true"></div>
+<div class="tr">
+<div><strong>С 2010 года</strong>Опт и розница</div>
+<div><strong>Гарантия низкой цены</strong>Нашли дешевле? Решим вопрос</div>
+<div><strong>Доставка по России</strong>Бесплатная — на условиях магазина</div>
+<div><strong>Установка в магазине</strong>Ул. Погодина, 5г</div>
+</div>
+</div>
+
+<section id="cat"><div class="w">
+<h2>Всё для автозвука в одном месте</h2>
+<div class="bento">
+<a class="cat big" href="#"><span>🔊</span><div><h3>Сабвуферы</h3><small>Пассивные и активные, короба и запчасти</small></div></a>
+<a class="cat" href="#"><span>🎵</span><div><h3>Классическая акустика</h3><small>Компонентная, коаксиальная</small></div></a>
+<a class="cat" href="#"><span>📣</span><div><h3>Эстрадная акустика</h3><small>Мидбасы, широкополосная</small></div></a>
+<a class="cat" href="#"><span>📻</span><div><h3>Магнитолы</h3><small>Teyes, Swat, Incar</small></div></a>
+<a class="cat" href="#"><span>⚡</span><div><h3>Усилители</h3><small>Моноблоки, 2 и 4 канала</small></div></a>
+<a class="cat big" href="#"><span>🔇</span><div><h3>Вибро- и шумоизоляция</h3><small>Материалы для дверей, пола и багажника</small></div></a>
+<a class="cat" href="#"><span>🔋</span><div><h3>Питание</h3><small>Генераторы, АКБ, кабели</small></div></a>
+<a class="cat" href="#"><span>📦</span><div><h3>Короба и подиумы</h3><small>Кольца, сетки, накладки</small></div></a>
+<a class="cat" href="#"><span>🚗</span><div><h3>Парктроники и сигнализации</h3><small>Камеры, регистраторы</small></div></a>
+</div></div></section>
+
+<section id="quiz"><div class="w"><div class="quiz">
+<div><h2>Подберём звук под ваш автомобиль</h2><p>Три вопроса, и мастер магазина пришлёт комплект с ценой в Telegram.</p></div>
+<div><div class="bar"><i id="qb"></i></div><div id="qa" aria-live="polite"></div></div>
+</div></div></section>
+
+<section id="hits"><div class="w">
+<h2>Советуем сейчас</h2>
+<div class="grid3">
+<article class="card"><div class="ph">📻</div><span class="tag">Советуем</span><h3>Авто магнитола Swat ANB-7020</h3><div class="pr">10 990 ₽</div><button class="btn p add">В корзину</button></article>
+<article class="card"><div class="ph">🎵</div><span class="tag">Советуем</span><h3>Colt Scout 6 component</h3><div class="pr">3 950 ₽</div><button class="btn p add">В корзину</button></article>
+<article class="card"><div class="ph">⚡</div><span class="tag">Советуем</span><h3>Генератор WPS Krauf Tesla 253A</h3><div class="pr">14 500 ₽</div><button class="btn p add">В корзину</button></article>
+</div></div></section>
+
+<section id="sale"><div class="w">
+<h2>Акции магазина</h2>
+<div class="promo">
+<a href="#"><h3>Установка магнитолы в подарок</h3><p>При покупке магнитолы монтаж за наш счёт.</p></a>
+<a href="#"><h3>Комплектом дешевле</h3><p>Акустика, усилитель и провода по цене ниже, чем по отдельности.</p></a>
+<a href="#"><h3>Трейд-ин на сабвуфер</h3><p>Сдайте старый и получите скидку на новый.</p></a>
+<a href="#"><h3>Подарочные сертификаты</h3><p>Подарок для тех, кто любит громкую музыку в машине.</p></a>
+</div></div></section>
+
+<section id="service"><div class="w">
+<h2>Установка и настройка в нашем сервисе</h2>
+<div class="steps">
+<div><b>Консультация</b><span>Обсуждаем музыку, бюджет и авто.</span></div>
+<div><b>Подбор</b><span>Слушаем разные динамики вживую.</span></div>
+<div><b>Установка</b><span>Аккуратный монтаж, ровные провода.</span></div>
+<div><b>Настройка</b><span>Выставляем звук под ваш салон.</span></div>
+</div></div></section>
+
+<section><div class="w"><div class="gar">
+<div><h2>Нашли дешевле? Решим вопрос</h2><p>Пришлите ссылку на товар у конкурента, и мы предложим свою цену.</p></div>
+<form id="gf"><input name="u" placeholder="Ссылка на товар" aria-label="Ссылка на товар" required><input name="p" type="tel" placeholder="Ваш телефон" aria-label="Телефон" required><button class="btn" type="submit">Отправить заявку</button><small id="gm"></small></form>
+</div></div></section>
+
+<div class="mq" aria-label="Бренды"><div><span>Teyes</span><span>Alphard</span><span>Idol Audio</span><span>CARAV</span><span>Basson</span><span>AMP</span><span>Incar</span><span>Comfort</span><span>Teyes</span><span>Alphard</span><span>Idol Audio</span><span>CARAV</span><span>Basson</span><span>AMP</span><span>Incar</span><span>Comfort</span></div></div>
+
+<section id="reviews"><div class="w">
+<h2>Что говорят покупатели</h2>
+<div class="grid3 rv">
+<div class="card"><q>Здесь объяснят, что и в какой связке будет звучать нормально.</q><small>Андрей Я., отзыв на сайте</small></div>
+<div class="card"><q>Поставили акустику, всё установили и настроили на следующий день.</q><small>karloson auto, отзыв на сайте</small></div>
+<div class="card"><q>Подобрали комплект под бюджет, собрали и настроили качественно.</q><small>Владислав С., отзыв на сайте</small></div>
+</div></div></section>
+
+<section id="contacts"><div class="w"><h2>Приезжайте послушать</h2><div class="ct">
+<ul id="help">
+<li><b>Адрес</b><br>г. Владимир, ул. Погодина, 5г (2 этаж)</li>
+<li><b>Часы работы</b><br>Ежедневно с 09:00 до 19:00</li>
+<li><b>Связь</b><br><a href="tel:+79308300714">+7 (930) 830-07-14</a> · <a href="mailto:info@bassmagaz.ru">info@bassmagaz.ru</a></li>
+<li><a href="https://t.me/Bassmagaz">Telegram</a> · <a href="https://vk.com/bassmagaz">VK</a> · <a href="https://www.youtube.com/c/BassMagaz33">YouTube</a> · <a href="https://wa.me/79308300714">WhatsApp</a></li>
+</ul>
+<div class="map"><div><b>Владимир, ул. Погодина, 5г</b><br><br><a class="btn p" href="https://yandex.ru/maps/?text=Владимир, ул. Погодина, 5г">Построить маршрут</a></div></div>
+</div></div></section>
+</main>
+
+<footer><div class="w">
+<div class="fl"><a href="#">Оплата</a><a href="#">Доставка</a><a href="#">Гарантия</a><a href="#">Политика обработки персональных данных</a></div>
+<p>© 2026 BassMagaz. Сайт носит информационный характер и не является публичной офертой. Точную цену и комплектацию уточняйте по телефону.</p>
+</div></footer>
+<a class="btn p fab" href="https://t.me/Bassmagaz">Написать в Telegram</a>
+
+<script>
+(function(){
+var eq=document.getElementById('eq');
+for(var i=0;i<28;i++){var b=document.createElement('b');b.style.setProperty('--h',(.25+Math.abs(Math.sin(i*.7))*.75).toFixed(2));b.style.animationDelay=(-i*.11).toFixed(2)+'s';b.style.animationDuration=(1+(i%5)*.18)+'s';eq.appendChild(b)}
+var r=document.documentElement;
+try{var t=localStorage.getItem('bm-theme');if(t)r.setAttribute('data-theme',t)}catch(e){}
+document.getElementById('th').onclick=function(){var d=r.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');var n=d==='dark'?'light':'dark';r.setAttribute('data-theme',n);try{localStorage.setItem('bm-theme',n)}catch(e){}};
+var c=0,cn=document.getElementById('cn');
+document.querySelectorAll('.add').forEach(function(b){b.onclick=function(){cn.textContent=++c;b.textContent='Добавлено'}});
+var Q=[['На чём ездите?',['Седан','Кроссовер','Хэтчбек','Другое']],['Что хотите улучшить?',['Чище звук','Больше баса','Новая магнитола','Всё сразу']],['Какой бюджет?',['До 15 000 ₽','15–40 000 ₽','От 40 000 ₽','Пока не знаю']]],s=0,a=[],qa=document.getElementById('qa'),qb=document.getElementById('qb');
+function show(){qb.style.width=(s/Q.length*100)+'%';qa.innerHTML='';
+if(s<Q.length){var h=document.createElement('h3');h.textContent=Q[s][0];qa.appendChild(h);var o=document.createElement('div');o.className='opts';Q[s][1].forEach(function(x){var b=document.createElement('button');b.className='opt';b.textContent=x;b.onclick=function(){a.push(x);s++;show()};o.appendChild(b)});qa.appendChild(o)}
+else{var h=document.createElement('h3');h.textContent='Готово. Отправим вам комплект';qa.appendChild(h);var p=document.createElement('p');p.style.margin='12px 0 16px';p.textContent='Ваш выбор: '+a.join(', ')+'.';qa.appendChild(p);var l=document.createElement('a');l.className='btn p';l.textContent='Получить подбор в Telegram';l.href='https://t.me/Bassmagaz?text='+encodeURIComponent('Здравствуйте! Подберите звук. '+a.join(', '));qa.appendChild(l);var rb=document.createElement('button');rb.className='btn';rb.style.marginLeft='8px';rb.textContent='Пройти заново';rb.onclick=function(){s=0;a=[];show()};qa.appendChild(rb)}}
+show();
+document.getElementById('gf').onsubmit=function(e){e.preventDefault();document.getElementById('gm').textContent='Заявка принята. Перезвоним в рабочее время.';e.target.reset()};
+document.getElementById('cart').onclick=function(){alert&&0};
+})();
+</script>
+</body>
+</html>
